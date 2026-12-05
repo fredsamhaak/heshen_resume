@@ -12,50 +12,40 @@
 
 </details>
 
-## Self Evaluation
+## Professional Summary
 
-Achievement-driven, with strong execution and delivery capabilities.
+**Bioinformatics R&D | Multi-omics Analysis and Modeling | Research Workflow Automation and AI**
 
-A collaborative team player who communicates effectively and leverages complementary strengths across teams.
+B.S. from China Agricultural University and M.S. from the Chinese Academy of Agricultural Sciences (bioinformatics track, admitted by recommendation without the entrance exam). Nearly eight years of experience in bioinformatics and biomedicine. Familiar with biopharma R&D from early discovery through pre-approval clinical development.
 
-Strong interest in applying AI (machine learning, deep learning, and large language models) to biomedicine.
+Led or contributed to projects analyzing and modeling multi-omics and clinical data. Worked on experimental design, sequencing data analysis, and results delivery for single-cell research projects. Automated primer design and evaluation workflows.
 
-Open-source contributor to [OmicVerse](https://github.com/Starlitnightly/omicverse) (a Python library for single-cell analysis), where I implemented local LLM deployment for automatic cell subpopulation annotation.
+- **Certification.** Earned the [LangChain Certified Agent Engineer (LCAE)](https://certs.langchain.com/2624f232-c281-4393-a483-59750189dd5a#acc.PkAQ87wI) credential in November 2026.
+- **Open-source contribution.** Added cell type annotation using local large language models to [OmicVerse](https://github.com/omicverse/omicverse), an open-source single-cell and multi-omics analysis library, and wrote a user guide.
+
+Motivated by seeing projects through to concrete results. Interested in applying machine learning, deep learning, large language models, and agents to biomedicine and research workflows.
 
 ## Skills
 
-- Practical experience using **Python** for EDA, data cleaning, predictive modeling (machine learning and deep learning), statistical analysis, and data visualization, with proficiency in NumPy, Pandas, scikit-learn, PyTorch, SciPy, StatsModels, pingouin, Matplotlib, seaborn, and related libraries.
+### Technical Skills
 
-- Single-cell data analysis: Scanpy, OmicVerse, scvi-tools, harmonypy, scverse (scVelo, cellrank), decoupler, StaVia, Scirpy, muon, etc.
+- **Data analysis.** Experience with single-cell and bulk RNA-seq, WES/WGS, microbiome analysis, and associations between multi-omics data and phenotypes. Familiar with Scanpy, OmicVerse, and scvi-tools for single-cell analysis and PyDESeq2 for transcriptome analysis.
+- **Statistical modeling.** Proficient in Python (NumPy, Pandas, SciPy, scikit-learn, PyTorch) for statistical testing, feature engineering, and predictive modeling. Several years of experience reproducing published methods, comparing workflows, and cross-validating models.
+- **Workflow automation and AI.** Translate experimental requirements into computational rules and implement them as executable workflows. Deploy and test workflows in Linux and high-performance computing environments, retaining parameters and run records for review. Familiar with agent development and evaluation tools, including LangChain, LangGraph, Deep Agents, and LangSmith.
 
-- Transcriptome analysis: PyDESeq2, gseqpy, etc.
+### Soft Skills
 
-- Hands-on experience in broader bioinformatics analyses, including mutation detection, genome assembly, gene homology annotation, and gene family analysis.
-
-- Proficient in Linux environments and high-performance computing (HPC) clusters.
-
-- Able to rapidly identify project context and key pain points, and propose practical AI- and bioinformatics-driven solutions.
-
-- Strong cross-functional collaboration and communication skills to drive efficient project delivery.
-
+Work effectively as both a team member and a team lead, with an emphasis on clear communication and complementary strengths. Quickly understand business needs and translate them into practical bioinformatics and AI solutions.
 
 ## Education
 
-- 2015/09 – 2018/07            [Chinese Academy of Agricultural Sciences](http://www.caas.cn/en/), Master of Science, Vegetable Science (Bioinformatics)
+- 2015/09 – 2018/07 · [Chinese Academy of Agricultural Sciences](http://www.caas.cn/en/), M.S. in Vegetable Science (Bioinformatics track)
 
-    Supervisor: Prof. Sanwen Huang
+    Supervised by Prof. Sanwen Huang, a member of the Chinese Academy of Sciences.
 
-- 2011/09 – 2015/07            [China Agricultural University](http://en.cau.edu.cn), Bachelor of Science, Horticulture Science
+- 2011/09 – 2015/07 · [China Agricultural University](http://en.cau.edu.cn), B.S. in Horticulture
 
-    Supervisor: Prof. Guojie Liu
-
-## Research in School
-
-- 2015/09 – 2016/08            Bioinformatic analysis of ploidy changes of *Phytophthora infestans*. (Graduate School)
-
-    - Analyzed treatment-related ploidy changes in *Phytophthora infestans* using three adjacent SNP loci as a haplotype marker set.
-
-- 2015/04 – 2015/06            Built three different mutation detection pipelines based on WGS technology and compared them with each other. (Undergraduate School)
+    Supervised by Prof. Guojie Liu.
 
 ## Work Experience
 
@@ -63,154 +53,96 @@ Open-source contributor to [OmicVerse](https://github.com/Starlitnightly/omicver
 
 **[Beijing GensKey Medical Laboratory Co., Ltd.](https://www.genskey.com/h-col-113.html)**, Bioinformatics R&D Engineer (AI Enablement)
 
-Key Projects:
+- **Primer Design and In Silico Evaluation System**
 
-+ **Primer Design and In Silico Evaluation System**
+    - Translated laboratory SOPs into a three-stage workflow for design, initial screening, and specificity evaluation. Integrated Primer3, MFEprimer, and BLAST to assess primer dimers and coverage in the initial screen and provide NT sequence homology evidence for manual review.
+    - Reduced routine jobs to four inputs and recorded reference resource versions, run parameters, and results. Deployed the command-line workflow on Linux and verified it with 88 unit tests and workflow regression tests.
+    - Built and tested a Vue and FastAPI web prototype for submitting jobs, tracking progress, comparing candidates, and exporting results.
 
-    - Automated existing SOPs, including reference sequence downloads, caching, indexing, and GFF3-based target matching, deduplication, and sequence extraction.
-    - Implemented region-based primer design and rule-based filtering with Primer3; integrated MFEprimer and BLAST for primer-dimer checks, strain coverage assessment, and sequence homology screening against the NT database.
-    - Built a three-stage command-line workflow covering design, initial screening, and specificity evaluation; completed Linux deployment and regression testing.
-    - Supported traceability and reproducibility through resource versioning, parameter and code snapshots, execution logs, and result reports.
-    - Developed and tested a Vue/FastAPI web prototype demonstrating task submission, progress tracking, candidate comparison, and result export.
+- **Feasibility of Targeted Long-Read Sequencing**
 
-+ **Targeted Third-Generation Sequencing**
-
-    - Contributed to feasibility assessment through sequencing data QC, bacterial and fungal detection analysis, and chimeric read analysis; compared read support across primers, tools, and databases to inform method selection.
+    - Performed sequencing data quality control and analyzed chimeric reads. Compared read evidence for bacterial and fungal detection across primers, analysis tools, and databases to assess feasibility.
 
 ### 2023/05 - 2026/03
 
-[**Beijing RuiJian Biotechnology Co., Ltd. / China Association for the Promotion of Human Health Science and Technology**], Bioinformatics Engineer (Researcher, Head)
+**Beijing RuiJian Biotechnology Co., Ltd. / China Association for the Promotion of Human Health Science and Technology**, Bioinformatics Researcher (Lead)
 
-Responsibilities:
+- **Single-Cell Transcriptomics Research Services**
 
-+ Led the construction and upgrade of the **scRNA-seq data analysis pipeline** (scientific research services)
+    - Worked with wet-lab leads on experimental design for client projects. Built and upgraded the scRNA-seq workflow for expression matrix generation, quality control, clustering, cell type annotation, and differential expression analysis.
+    - Conducted pseudotime, cell–cell communication, and BCR/TCR analyses as needed. Delivered results, explained findings, and answered client questions.
 
-    - Collaborated with wet-lab leads on experimental design for research service projects.
-    - Led sequencing data analysis, including secondary analysis (expression matrix generation) and tertiary analysis (QC and filtering, cell clustering, subpopulation annotation, differential expression, pseudotime, cell–cell communication, transcription factor analysis, BCR/TCR sequencing, etc.).
-    - Presented analytical results and resolved technical questions from stakeholders.
+- **Tumor Neoantigen Screening Workflow**
 
-+ Led the construction of the **tumor neoantigen (Neoantigen) bioinformatics pipeline**
+    - Built a candidate screening workflow combining somatic nonsynonymous variants from WES, MHC class I and II typing, predicted mutant peptide binding affinity, RNA-seq expression levels, and sequence alignment.
+    - Coordinated sequencing and analysis schedules with wet-lab leads and external sequencing teams.
 
-    - Designed and built the bioinformatics pipeline from 0 to 1:
-      - Detection and filtering of somatic non-synonymous mutations based on WES data
-      - MHC Class I & II typing based on WES and RNA-seq data
-      - Prediction of binding affinity between mutant peptides and MHC Class I & II
-      - Neoantigen selection based on binding affinity, gene expression levels, amino acid sequence alignment and other criteria
-        - Coordinated with wet-lab leads and external sequencing vendors; optimized the end-to-end project timeline and delivered strong outcomes in research cases.
+- **IVF Embryo Image Modeling.** Built an embryo image classifier using Gardner grades as labels (AUC 0.80–0.82) and designed a multimodal model combining embryo images with clinical biochemical measures.
 
-+ Led the construction of the **embryo selection pipeline based on IVF embryo image classification**
-
-    - Drawing on model architectures from Hang (2023) and Florian (2023), designed a multimodal deep learning model integrating embryo images and clinical biochemical indicators.
-    - Completed a classification model with Gardner score as the prediction target, achieving good performance (AUC: 0.80–0.82).
-
-+ Other projects led:
-
-    - Optimized culture medium composition and concentration (mesenchymal stem cell and blastocyst culture media) using DOE and machine learning, significantly reducing experimental workload and cost while providing local/global optimal solutions.
-    - Conducted project decomposition and technical research for target discovery and compound screening initiatives.
-    - Explored LLM-enabled transformation of bioinformatics analysis workflows.
-    - Delivered LLM-focused knowledge sharing and technical enablement.
-    - Led server evaluation, procurement, maintenance, and upgrades.
+- **Other R&D.** Proposed candidate formulations for mesenchymal stem cell and blastocyst culture media using design of experiments (DOE) and machine learning. Investigated methods for target discovery and compound screening and explored applications of large language models in bioinformatics.
 
 ### 2022/07 – 2022/12
 
-[**Shanghai Digital Gene AI Technology Co., Ltd.**], Bioinformatics Engineer
+**Shanghai Digital Gene AI Technology Co., Ltd.**, Bioinformatics Engineer
 
-Responsibilities:
+- **Fibrosis Gene and Target Analysis.** Contributed to bulk and single-cell RNA-seq analyses to identify genes and potential targets associated with lung, liver, and kidney fibrosis.
 
-+ Participated in fibrosis data analysis.
-    - Identified lung, liver, and kidney fibrosis-related genes and potential targets from transcriptome data using statistical methods.
+- **Antibody Developability Assessment.** Reproduced published metrics to screen candidate antibodies for potential developability risks based on CDR length, hydrophobicity, and charge. [Methods paper](https://www.pnas.org/doi/10.1073/pnas.1810576116)
 
-+ Participated in antibody developability index calculation.
-    - Reproduced the [classic paper on antibody developability index](https://www.pnas.org/doi/10.1073/pnas.1810576116) to assess early-stage antibody developability risks based on CDR length, hydrophobicity, charge, and related features.
+- **Antigen Presentation Prediction.** Contributed to reproducing MHC class I and II prediction methods and applied them to screen candidate neoantigens. [MHC class I study](https://pubmed.ncbi.nlm.nih.gov/31844290/) · [MHC class II study](https://pubmed.ncbi.nlm.nih.gov/31611695/)
 
-+ Participated in antigen presentation model development.
-    - Reproduced studies on MHC–neoantigen interactions and antigen presentation likelihood ([MHC-I](https://pubmed.ncbi.nlm.nih.gov/31844290/), [MHC-II](https://pubmed.ncbi.nlm.nih.gov/31611695/)), enabling effective screening of candidate neoantigens.
+- **HPV Testing Research.** Reviewed nucleic acid, antigen, and antibody tests and existing products to inform home-testing options.
 
-+ Participated in HPV detection research.
-    - Investigated HPV biology (genome and life cycle), testing methods (DNA/RNA, antigen, antibody), and existing products to support home-testing product planning.
+### 2022/01 – 2022/06
 
-### 2022/01 – 2022/06 
+**[Sanofi](https://www.sanofi.com)**, Data Scientist
 
-[**Sanofi**](https://www.sanofi.com), Data Scientist
+### 2020/08 – 2021/12
 
-### 2020/08 – 2021/12 
+**[Sanofi](https://www.sanofi.com)**, Associate Data Scientist
 
-[**Sanofi**](https://www.sanofi.com), Associate Data Scientist
+- **Centralized Clinical Trial Monitoring.** Used statistical methods to analyze key risk indicators (KRIs) and data quality (DQA), flagging trial sites with unusual results.
 
-Responsibilities:
+- **Clinical Trial Risk Modeling.** Led predictive modeling for adverse event underreporting and participant dropout. Built a workflow from data collection and feature engineering through model training, cross-validation, and application. Coordinated two colleagues to refine the approach.
 
-+ Conducted RBM (Risk-Based Monitoring) work, including KRI and DQA analyses, to identify clinical trial sites/regions with abnormal performance on key indicators using primarily statistical methods.
+### 2018/08 – 2020/07
 
-+ As the primary owner of a prediction project, drove the practical adoption of machine learning and deep learning in centralized monitoring.
-    - Focused on two risk scenarios—1) AE (Adverse Event) under-reporting and 2) subject dropout—and built the end-to-end ML pipeline from scratch, covering data acquisition, EDA, data cleaning and feature engineering, modeling (hyperparameter tuning, cross-validation, etc.), model evaluation, and deployment.
-    - Led and coordinated two colleagues; improved team capability through exploration, rapid experimentation (small-step iteration), discussion, and internal knowledge sharing.
+**[iCarbonX](https://www.icarbonx.com/en/)**, Bioinformatics Engineer / Data Analyst
 
-### 2018/08 – 2020/07 
+- **Single-Cell Drug Response Modeling in Breast Cancer.** Led modeling for Subchallenge 3 of the 2019 DREAM Challenge, predicting single-cell signaling responses to a drug treatment absent from the training data. Contributed to method design and implementation in the other three subchallenges. **The team placed first in all four subchallenges.** [Challenge paper](https://doi.org/10.15252/msb.202110402)
 
-[**iCarbonX**](https://www.icarbonx.com/en/), Bioinformatics Engineer/Data Analyst
+- **Multi-omics and Microbiome Modeling.** Contributed to analyses of proteomic, metabolomic, microbiome, and blood biochemistry data to identify candidate biomarkers associated with phenotypes. Led development of risk prediction models using 16S and metagenomic data and analyzed associations between microbial taxa and target phenotypes.
 
-Responsibilities:
+- **Variant Calling Workflow Comparison.** Contributed to short-read resequencing analysis. Built GATK and Strelka2 workflows, compared them with the existing BWA/SAMtools workflow, and helped roll out the new workflow.
 
-+ In a supporting role, deployed a GATK-based mutation detection pipeline to the production environment.
+- **Peptide Microarray Analysis.** Contributed to batch correction, epitope identification, and peptide selection. Evaluated a dimensionality reduction approach to batch correction on an initial set of test samples and used a greedy strategy to select peptide sets covering positive samples.
 
-    - Investigated and implemented mutation detection pipelines based on GATK and Strelka2, and benchmarked them against the existing BWA (SAMTOOLS) pipeline.
-
-+ As the primary coordinator, drove the launch of a dietary recommendation product that substantially improved the efficiency of in-house dietitians. Patent (No. 201911311565.0) was accepted by SIPO and is under review.
-
-    - Translated nutrition guidelines into mathematical formulations and implemented the core recipe recommendation algorithm.
-    - Coordinated a seven-member team to design and finalize product modules and details, and brought the product to operational readiness.
-
-+ **As the lead of a prediction project**, built health risk prediction models from scratch using 16S and metagenomic data of human gut microbiota.
-
-    - The workflow supports prediction of traits such as constipation and colorectal cancer risk.
-    - It also identifies strongly trait-associated microorganisms (genus/species level) with corresponding correlation estimates.
-
-+ As one of the three main members, participated in [DREAM Challenges](http://dreamchallenges.org/about-dream/): [Single Cell Signaling in Breast Cancer Challenge](https://www.synapse.org/#!Synapse:syn20366914/wiki/), whose mission was to predict the signaling responses of the breast cancer cell lines to drug treatment at the single-cell level. Won Champions(1/291) in all subchallenges(four in total).
-  
-    - Focused on Subchallenge 3: predicting signaling responses of cell lines under treatment with a novel drug.
-    - Co-designed data processing and machine learning methods for Subchallenges 1, 2, and 4; wrote and reviewed portions of the codebase.
-
-+ Applied statistical and machine learning methods to multi-omics data mining and found some reported and potential biomarkers.
-
-    - Established associations between multi-omics data and traits using statistical methods (case-control hypothesis testing, biomarker–trait correlation analysis) and machine learning methods (classification and regression).
-
-+ Analyzed data of peptide chips based on IST(Immune Signaling Technology), including EDA, correction of batch effects, epitope identification and selection of peptide quantity.
-
-    - A self-developed method based on dimensionality reduction and removal of batch-related components achieved effective batch correction in current samples and showed promise for incremental analysis.
-    - Applied literature-based statistical methods for epitope identification.
-    - Used a greedy search algorithm to select peptide counts, aiming to maximize positive-sample detection with as few peptides as possible.
-
+- **Nutrition Rules and Internal Delivery.** Turned nutrition guidelines into computational rules and implemented the core meal recommendation algorithm. Coordinated with colleagues and dietitians to pilot the tool internally.
 
 ## Publications
 
-- Li Y, Shen H, Zhou Q, Qian K, van der Lee T, Huang S. [Changing ploidy as a strategy: the Irish potato famine pathogen shifts ploidy in relation to its sexuality.](https://apsjournals.apsnet.org/doi/10.1094/MPMI-08-16-0156-R) Mol Plant Microbe Interact. 2017 Jan;30(1):45-52. doi: 10.1094/MPMI-08-16-0156-R. Epub 2017 Jan 27. PMID: 27957885. (Co-first author, IF: 4.307)
-- Liao Q, Du R, Gou J, Guo L, Shen H, Liu H, Nguyen JK, Ming R, Yin T, Huang S, Yan J. The genomic architecture of the sex-determining region and sex-related metabolic variation in Ginkgobiloba. Plant J. 2020 Dec;104(5):1399-1409. doi: 10.1111/tpj.15009. Epub 2020 Oct 27. PMID: 33015884. (IF: 6.417)
-- Gabor A, Tognetti M, Driessen A, Tanevski J, Guo B, Cao W, Shen H, Yu T, Chung V; Single Cell Signaling in Breast Cancer DREAM Consortium members, Bodenmiller B, Saez-Rodriguez J. Cell-to-cell and type-to-type heterogeneity of signaling networks: insights from the crowd. Mol Syst Biol. 2021 Oct;17(10):e10402. doi: 10.15252/msb.202110402. PMID: 34661974; PMCID: PMC8522707. (IF: 11.429)
+- **Co-author**, *Molecular Systems Biology* (2021). [Cell-to-cell and type-to-type heterogeneity of signaling networks: insights from the crowd](https://doi.org/10.15252/msb.202110402)
+- **Co-first author**, *Molecular Plant-Microbe Interactions* (2017). [Changing ploidy as a strategy: the Irish potato famine pathogen shifts ploidy in relation to its sexuality](https://doi.org/10.1094/MPMI-08-16-0156-R)
+- **Co-author**, *The Plant Journal* (2020). [The genomic architecture of the sex-determining region and sex-related metabolic variation in Ginkgo biloba](https://doi.org/10.1111/tpj.15009)
 
+## Academic Research
+
+- 2015/09 – 2016/08 · Master's thesis on ploidy changes in *Phytophthora infestans*. Used sets of three adjacent SNPs as haplotype markers to analyze changes across chromosomes before and after treatment.
+
+- 2015/04 – 2015/06 · Undergraduate thesis on WGS variant calling. Built three workflows and evaluated their results.
 
 ## Languages
 
-+ Foreign language:
-    - CET-6 (2016/12, 503)
-    - CET-4 (2012/06, 545)
-    - IELTS (2011/08, 6.0)
+- **English.** CET-6 (503, 2016/12), CET-4 (545, 2012/06), IELTS (6.0, 2011/08).
 
 ## Honors and Awards
 
-- 2019/12                    [Single Cell Signaling in Breast Cancer Challenge](https://www.synapse.org/#!Synapse:syn20366914/wiki/) organized by [DREAM Challenges](http://dreamchallenges.org/about-dream/); Champion (1/291) in all four subchallenges
-
-- 2015/12                    September Ninth Movement choral competition of CAAS; acted as chorus conductor; Second place
-
-- 2015/09 – 2017/09        First-class scholarship (twice); Second-class scholarship (once)
-
-- 2013/11                    Capital University Touch Rugby League; Rugby Disc champion
-
-- 2013/05                    Sunshine Sports Touch Rugby League of CAU; Rugby Cup runner-up
-
-- 2013/03                    [JA (Junior Achievement)](https://www.juniorachievement.org/web/ja-usa/home); [JA China](http://www.jachina.org/index.html?lang=en_US) Outstanding Volunteer Team
-
-- 2012/06                    The 7th ["Challenge Cup"](http://tiaozhanbei.net), Capital University Student Business Plan Competition; Third Prize (CAU)
-
-- 2012/06 – 2015/07        Third-class scholarship (Three times)
+- 2019/12 · **2019 DREAM Challenge on Single-Cell Signaling in Breast Cancer.** The team placed first in all four subchallenges. [Challenge paper](https://doi.org/10.15252/msb.202110402)
+- 2015/12 · Conducted the second-place choir at the Chinese Academy of Agricultural Sciences' competition commemorating the 80th anniversary of the December Ninth Movement.
+- 2015/09 – 2017/09 · First-class scholarship twice and second-class scholarship once.
+- 2013/11 · Plate division champion, Capital University Touch Rugby League.
+- 2013/05 · Cup division runner-up, China Agricultural University Sunshine Sports Touch Rugby League.
+- 2013/03 · Outstanding Volunteer Team, [JA China](http://www.jachina.org/index.html?lang=en_US).
+- 2012/06 · Third prize at China Agricultural University in the seventh Capital University [Challenge Cup](http://tiaozhanbei.net) Student Business Plan Competition.
 
 <p style="text-align: center; font-size: 20px;"><a href="#/">[Back Home]</a></p>
